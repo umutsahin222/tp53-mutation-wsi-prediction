@@ -1,0 +1,38 @@
+{
+  "train": [
+    "TCGA-A8-A07I",
+    "TCGA-E2-A14S",
+    "TCGA-E9-A1R4",
+    "TCGA-E2-A15I",
+    "TCGA-E9-A1N6",
+    "TCGA-A2-A0YM",
+    "TCGA-A8-A06O",
+    "TCGA-D8-A27E",
+    "TCGA-D8-A27I",
+    "TCGA-AC-A2BM",
+    "TCGA-A1-A0SB",
+    "TCGA-A8-A06N",
+    "TCGA-B6-A0IK",
+    "TCGA-A2-A04Q",
+    "TCGA-C8-A131",
+    "TCGA-AR-A1AL",
+    "TCGA-AC-A2QH",
+    "TCGA-C8-A12Q",
+    "TCGA-BH-A0EI",
+    "TCGA-A1-A0SN"
+  ],
+  "val": [
+    "TCGA-C8-A12W",
+    "TCGA-BH-A18G",
+    "TCGA-A8-A07J",
+    "TCGA-AN-A0XP",
+    "TCGA-A8-A07G"
+  ],
+  "test": [
+    "TCGA-Z7-A8R5",
+    "TCGA-E9-A5UO",
+    "TCGA-A2-A0D4",
+    "TCGA-BH-A1ES",
+    "TCGA-AO-A124"
+  ]
+}

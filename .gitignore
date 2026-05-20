@@ -1,0 +1,66 @@
+# =============================================================================
+# TCGA WSI project .gitignore
+#
+# Strategy: WHITELIST. We ignore everything by default and then explicitly
+# un-ignore only the source code, reports, and small result artifacts. This
+# guards against accidentally committing TCGA patient WSI data, which is
+# subject to dbGaP / TCGA data-access policies and must NEVER be pushed to a
+# public repository.
+# =============================================================================
+
+# Ignore everything at the root by default
+/*
+
+# --- Source code ---
+!/1_extract_patches.py
+!/2_train_model.py
+!/3_gradcam_inference.py
+!/4_analyze_results.py
+!/dataset.py
+!/_make_pdf.py
+!/_make_pptx.js
+
+# --- Project config (small) ---
+!/package.json
+!/package-lock.json
+
+# --- Reports / deliverables ---
+!/REPORT.md
+!/REPORT.pdf
+!/PRESENTATION.pptx
+!/proposal.docx
+!/proposal.pdf
+
+# --- Small result artifacts (numbers, plots, labels — NOT raw patient data) ---
+!/analysis_results.txt
+!/cv_results.txt
+!/results.txt
+!/extract_log.txt
+!/train_log.txt
+!/train_kfold_log.txt
+!/training_log.csv
+!/per_patient_detailed.csv
+!/dataset_labels.csv
+!/splits.json
+!/split.json
+!/mutations.txt
+!/gdc_manifest.2026-04-16.192851.txt
+!/confusion_matrix.png
+!/gradcam_results.png
+!/site_bias.png
+
+# --- Repo metadata ---
+!/.gitignore
+!/README.md
+!/LICENSE
+
+# =============================================================================
+# Explicitly EXCLUDED (covered by the /* rule above, listed here for clarity):
+#   - All UUID directories (raw TCGA .svs whole-slide images, ~21 GB)
+#   - processed_patches/   (extracted image patches)
+#   - runs/                (TensorBoard / training run outputs)
+#   - node_modules/        (JS deps for _make_pptx.js)
+#   - __pycache__/         (Python bytecode)
+#   - best_model.pt        (trained model weights — reproducible from code)
+#   - gdc-client.exe       (downloaded binary, not project code)
+# =============================================================================

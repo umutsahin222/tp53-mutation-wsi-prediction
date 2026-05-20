@@ -1,0 +1,192 @@
+{
+  "0": {
+    "train": [
+      "TCGA-C8-A12W",
+      "TCGA-C8-A12Q",
+      "TCGA-AO-A124",
+      "TCGA-A1-A0SB",
+      "TCGA-AR-A1AL",
+      "TCGA-E9-A1N6",
+      "TCGA-E2-A14S",
+      "TCGA-A2-A0D4",
+      "TCGA-E9-A5UO",
+      "TCGA-A8-A07J",
+      "TCGA-AN-A0XP",
+      "TCGA-E2-A15I",
+      "TCGA-E9-A1R4",
+      "TCGA-Z7-A8R5",
+      "TCGA-B6-A0IK",
+      "TCGA-A8-A07G",
+      "TCGA-AC-A2QH",
+      "TCGA-AC-A2BM",
+      "TCGA-D8-A27I",
+      "TCGA-BH-A18G"
+    ],
+    "val": [
+      "TCGA-C8-A131",
+      "TCGA-A2-A04Q",
+      "TCGA-A8-A06N",
+      "TCGA-BH-A0EI"
+    ],
+    "test": [
+      "TCGA-A8-A06O",
+      "TCGA-D8-A27E",
+      "TCGA-A2-A0YM",
+      "TCGA-A8-A07I",
+      "TCGA-BH-A1ES",
+      "TCGA-A1-A0SN"
+    ]
+  },
+  "1": {
+    "train": [
+      "TCGA-B6-A0IK",
+      "TCGA-E9-A1N6",
+      "TCGA-AN-A0XP",
+      "TCGA-BH-A18G",
+      "TCGA-E9-A5UO",
+      "TCGA-A8-A06N",
+      "TCGA-AC-A2QH",
+      "TCGA-A1-A0SN",
+      "TCGA-AO-A124",
+      "TCGA-A2-A0D4",
+      "TCGA-AR-A1AL",
+      "TCGA-A8-A06O",
+      "TCGA-E2-A15I",
+      "TCGA-Z7-A8R5",
+      "TCGA-A8-A07I",
+      "TCGA-E9-A1R4",
+      "TCGA-A2-A0YM",
+      "TCGA-BH-A1ES",
+      "TCGA-A8-A07J",
+      "TCGA-E2-A14S"
+    ],
+    "val": [
+      "TCGA-D8-A27E",
+      "TCGA-C8-A12W",
+      "TCGA-A2-A04Q",
+      "TCGA-D8-A27I"
+    ],
+    "test": [
+      "TCGA-C8-A12Q",
+      "TCGA-BH-A0EI",
+      "TCGA-A8-A07G",
+      "TCGA-A1-A0SB",
+      "TCGA-C8-A131",
+      "TCGA-AC-A2BM"
+    ]
+  },
+  "2": {
+    "train": [
+      "TCGA-A8-A06N",
+      "TCGA-AR-A1AL",
+      "TCGA-A8-A06O",
+      "TCGA-BH-A18G",
+      "TCGA-A2-A0YM",
+      "TCGA-C8-A131",
+      "TCGA-E9-A1R4",
+      "TCGA-C8-A12W",
+      "TCGA-E9-A5UO",
+      "TCGA-AN-A0XP",
+      "TCGA-A1-A0SN",
+      "TCGA-Z7-A8R5",
+      "TCGA-D8-A27E",
+      "TCGA-A8-A07I",
+      "TCGA-C8-A12Q",
+      "TCGA-A8-A07G",
+      "TCGA-A8-A07J",
+      "TCGA-A2-A04Q",
+      "TCGA-BH-A0EI",
+      "TCGA-AC-A2BM"
+    ],
+    "val": [
+      "TCGA-AC-A2QH",
+      "TCGA-E9-A1N6",
+      "TCGA-A1-A0SB",
+      "TCGA-BH-A1ES"
+    ],
+    "test": [
+      "TCGA-AO-A124",
+      "TCGA-D8-A27I",
+      "TCGA-E2-A15I",
+      "TCGA-E2-A14S",
+      "TCGA-B6-A0IK",
+      "TCGA-A2-A0D4"
+    ]
+  },
+  "3": {
+    "train": [
+      "TCGA-AC-A2BM",
+      "TCGA-A1-A0SN",
+      "TCGA-A8-A07I",
+      "TCGA-BH-A1ES",
+      "TCGA-AR-A1AL",
+      "TCGA-A2-A04Q",
+      "TCGA-E9-A5UO",
+      "TCGA-A8-A06O",
+      "TCGA-A8-A07G",
+      "TCGA-A8-A06N",
+      "TCGA-C8-A12Q",
+      "TCGA-B6-A0IK",
+      "TCGA-A8-A07J",
+      "TCGA-BH-A0EI",
+      "TCGA-C8-A12W",
+      "TCGA-AO-A124",
+      "TCGA-E2-A14S",
+      "TCGA-E2-A15I",
+      "TCGA-A2-A0YM",
+      "TCGA-D8-A27I"
+    ],
+    "val": [
+      "TCGA-D8-A27E",
+      "TCGA-A1-A0SB",
+      "TCGA-C8-A131",
+      "TCGA-A2-A0D4"
+    ],
+    "test": [
+      "TCGA-BH-A18G",
+      "TCGA-E9-A1N6",
+      "TCGA-AN-A0XP",
+      "TCGA-Z7-A8R5",
+      "TCGA-E9-A1R4",
+      "TCGA-AC-A2QH"
+    ]
+  },
+  "4": {
+    "train": [
+      "TCGA-A1-A0SB",
+      "TCGA-A8-A06O",
+      "TCGA-AN-A0XP",
+      "TCGA-D8-A27I",
+      "TCGA-BH-A1ES",
+      "TCGA-BH-A0EI",
+      "TCGA-A1-A0SN",
+      "TCGA-C8-A12Q",
+      "TCGA-BH-A18G",
+      "TCGA-A8-A07G",
+      "TCGA-AC-A2QH",
+      "TCGA-Z7-A8R5",
+      "TCGA-D8-A27E",
+      "TCGA-AO-A124",
+      "TCGA-A2-A0D4",
+      "TCGA-E9-A1R4",
+      "TCGA-B6-A0IK",
+      "TCGA-E2-A15I",
+      "TCGA-AC-A2BM",
+      "TCGA-C8-A131"
+    ],
+    "val": [
+      "TCGA-A8-A07I",
+      "TCGA-E2-A14S",
+      "TCGA-A2-A0YM",
+      "TCGA-E9-A1N6"
+    ],
+    "test": [
+      "TCGA-AR-A1AL",
+      "TCGA-E9-A5UO",
+      "TCGA-A8-A06N",
+      "TCGA-C8-A12W",
+      "TCGA-A2-A04Q",
+      "TCGA-A8-A07J"
+    ]
+  }
+}

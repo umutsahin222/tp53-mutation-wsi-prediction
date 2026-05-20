@@ -1,0 +1,14 @@
+Best epoch: 2
+Best val patient AUC: 1.0000
+Test patch-loss: 2.0219
+Test patient AUC: 0.0000
+Test patient F1:  0.0000
+Test patient Acc: 0.4000
+
+Per-patient predictions (test set):
+         pid     prob  label
+TCGA-A2-A0D4 0.559122      0
+TCGA-AO-A124 0.220416      1
+TCGA-BH-A1ES 0.474069      0
+TCGA-E9-A5UO 0.812040      0
+TCGA-Z7-A8R5 0.465634      0

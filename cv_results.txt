@@ -1,0 +1,48 @@
+=== Patient-level Stratified 5-Fold CV ===
+
+Fold 0: AUC=0.2500  F1=0.0000  Acc=0.6667
+Fold 1: AUC=0.7500  F1=0.6667  Acc=0.8333
+Fold 2: AUC=0.2500  F1=0.0000  Acc=0.5000
+Fold 3: AUC=0.2000  F1=0.0000  Acc=0.5000
+Fold 4: AUC=0.8000  F1=0.4000  Acc=0.5000
+
+Per-fold AUC:    0.4500 +/- 0.2665  (n=5)
+Per-fold F1:     0.2133 +/- 0.2746
+Per-fold Acc:    0.6000 +/- 0.1333
+
+Pooled patient-level AUC: 0.4091
+Pooled patient-level F1:  0.2500
+Pooled patient-level Acc: 0.6000
+
+All patient predictions (pooled across folds):
+         pid     prob  label
+TCGA-A1-A0SB 0.258471      0
+TCGA-A1-A0SN 0.419537      0
+TCGA-A2-A04Q 0.479362      0
+TCGA-A2-A0D4 0.194266      0
+TCGA-A2-A0YM 0.049006      1
+TCGA-A8-A06N 0.896827      0
+TCGA-A8-A06O 0.005884      1
+TCGA-A8-A07G 0.050618      0
+TCGA-A8-A07I 0.002912      0
+TCGA-A8-A07J 0.999280      0
+TCGA-AC-A2BM 0.075944      0
+TCGA-AC-A2QH 0.235748      1
+TCGA-AN-A0XP 0.264953      0
+TCGA-AO-A124 0.194756      1
+TCGA-AR-A1AL 0.000306      0
+TCGA-B6-A0IK 0.201632      1
+TCGA-BH-A0EI 0.426177      0
+TCGA-BH-A18G 0.140360      0
+TCGA-BH-A1ES 0.440714      0
+TCGA-C8-A12Q 0.186760      1
+TCGA-C8-A12W 0.897791      1
+TCGA-C8-A131 0.800727      1
+TCGA-D8-A27E 0.189504      0
+TCGA-D8-A27I 0.714222      0
+TCGA-E2-A14S 0.219188      0
+TCGA-E2-A15I 0.365855      0
+TCGA-E9-A1N6 0.387676      0
+TCGA-E9-A1R4 0.536444      0
+TCGA-E9-A5UO 0.606140      0
+TCGA-Z7-A8R5 0.508803      0
